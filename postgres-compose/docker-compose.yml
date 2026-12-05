@@ -1,14 +1,12 @@
 
-# You should know that Docker Compose works with services.
-# 1 service = 1 container.
-# For example, a service, a server, a client, a database...
-# We use the keyword 'services' to start to create services.
 services:
   pgsql-db:
-    image: postgres:latest
+    # https://hub.docker.com/_/postgres/tags
+    # the latest tag is a moving target, so we use a specific version tag to ensure that the same version of Postgres is used across all environments.
+    image: postgres:19
     container_name: pgsql-db
     ports:
-      - 5432:5432
+      - 127.0.0.1:5432:5432
     restart: always
     volumes:
       - pgsql-data:/var/lib/postgresql

@@ -3,6 +3,7 @@ services:
     container_name: seq-server
     # https://hub.docker.com/r/datalust/seq/tags
     # at 05/12/2026 latest tag is 2026.2.17775
+    # the latest tag is a moving target, so we use a specific version tag to ensure that the same version of Seq is used across all environments.
     image: datalust/seq:2026.2.17775
     volumes:
       - seq-data:/data
