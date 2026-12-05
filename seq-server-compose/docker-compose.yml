@@ -1,7 +1,9 @@
 services:
   seq-server:
     container_name: seq-server
-    image: datalust/seq:latest
+    # https://hub.docker.com/r/datalust/seq/tags
+    # at 05/12/2026 latest tag is 2026.2.17775
+    image: datalust/seq:2026.2.17775
     volumes:
       - seq-data:/data
     ports:
